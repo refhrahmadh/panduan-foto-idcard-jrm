@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Foto ID Card JRM (Copy)</title>
+<meta name="claude:search" content="Panduan foto untuk pembuatan ID card dan lanyard guru dan karyawan Yayasan Pendidikan Jabal Rahmah Mulia. Berisi ketentuan foto, contoh foto dan hasil ID card, hal yang perlu dihindari, ketentuan upload, serta prompt AI yang bisa disalin untuk merapikan foto formal. Tampilan oranye-merah dengan aksen biru navy seperti kartu identitas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, an official staff handout: friendly, clear, school-like
+   IDEA the printed ID card itself: orange-red gradient band, navy lettering, white card faces
+   PICTURE the real "photo sent -> printed ID card" pair, large, near the top
+   COLOUR ID-card orange-red gradient field; navy ink; green ticks, red crosses; white cards
+   TYPE Poppins throughout (the card's own lettering), weights 400-700
+   LAYOUT gradient header with logo chip; checklist left, example pair right; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff7f0,#17120f);--card:light-dark(#ffffff,#221b17);--ink:light-dark(#22232b,#f3ece6);--muted:light-dark(#62636e,#b6aca4);--navy:light-dark(#1f2560,#aab3ff);--orange:#f15a22;--line:light-dark(#efe3da,#3a2f28);--soft:light-dark(#fff0e4,#2c211a);--ok:#1e9e5a;--bad:#d93025}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(16px,4vw)}
+h2{font-size:clamp(24px,3.2vw,32px);line-height:1.15;letter-spacing:-.01em;color:var(--navy);margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 22px;max-width:62ch}
+section{padding:clamp(32px,5vw,56px) 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(120deg,#e8261c 0%,#f15a22 55%,#ff9a00 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:22px solid rgba(255,255,255,.14);width:520px;height:520px;right:-180px;top:-260px}
+.hero::after{border-width:8px;width:700px;height:700px;right:-270px;top:-350px}
+.hero .wrap{position:relative;padding-top:28px;padding-bottom:40px}
+.logo{background:#fff;border-radius:14px;padding:10px 16px;display:inline-block;box-shadow:0 6px 20px rgba(120,30,0,.18)}
+.logo img{width:min(300px,62vw)}
+.hero h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;letter-spacing:-.02em;margin:24px 0 10px;text-wrap:balance}
+.hero p{margin:0;max-width:60ch;font-size:17px;opacity:.95}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+.nav a{flex:none;color:var(--navy);text-decoration:none;font-weight:600;font-size:14px;padding:9px 14px;border-radius:999px}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);outline:none}
+.nav a.cta{background:var(--orange);color:#fff;margin-left:auto}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="logo"><img src="img/logo.png" alt="Yayasan Pendidikan Jabal Rahmah Mulia — Cerdas, Disiplin, Sholeh"></div>
+    <h1>Panduan Foto ID Card &amp; Lanyard</h1>
+    <p>Untuk seluruh guru dan karyawan. Foto Anda akan dicetak langsung di ID Card, jadi pastikan foto memenuhi ketentuan di bawah ini. Foto yang tidak sesuai akan diminta untuk dikirim ulang.</p>
+  </div>
+</header>
+<nav class="nav" aria-label="Bagian halaman">
+  <div class="wrap">
+    <a href="#ketentuan">Ketentuan foto</a>
+    <a href="#hindari">Yang dihindari</a>
+    <a href="#upload">Ketentuan upload</a>
+    <a href="#ai">Rapikan dengan AI</a>
+    <a class="cta" href="https://forms.gle/9GrPfepvzp17en816">Isi Google Form</a>
+  </div>
+</nav>
+
+<style>
+.grid1{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:start}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.rules li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;margin-top:2px}
+.ic.ok{background:var(--ok)}.ic.no{background:var(--bad)}
+.ic svg{width:14px;height:14px}
+.rules b{display:block;color:var(--navy);font-size:17px;line-height:1.3}
+.rules span{color:var(--muted);font-size:15px}
+.rules strong{color:var(--ink)}
+.ex{background:var(--soft);border-radius:20px;padding:20px;position:sticky;top:76px}
+.ex h3{margin:0 0 14px;color:var(--navy);font-size:18px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);align-items:center;gap:8px}
+.pair figure{margin:0;text-align:center}
+.pair img{border-radius:14px;box-shadow:0 10px 24px rgba(120,40,0,.16);width:100%;height:auto;background:#fff}
+.pair figcaption{font-weight:700;font-size:14px;margin-top:10px;color:var(--navy)}
+.pair figure:last-child figcaption{color:var(--orange)}
+.arrow{width:34px;height:34px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.arrow svg{width:16px;height:16px}
+.notes{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;font-size:14px}
+.notes li{display:flex;gap:10px;align-items:center}
+.notes .ic{width:20px;height:20px;margin:0;flex:none}.notes .ic svg{width:11px;height:11px}
+@media(max-width:820px){.grid1{grid-template-columns:minmax(0,1fr)}.ex{position:static;order:-1}}
+</style>
+<main>
+<section id="ketentuan" style="border-top:0">
+  <div class="wrap">
+    <h2>Ketentuan foto</h2>
+    <p class="lead">Tujuh syarat agar foto rapi dan seragam untuk semua guru dan karyawan.</p>
+    <div class="grid1">
+      <ul class="rules" id="rules"></ul>
+      <aside class="ex" aria-label="Contoh foto yang sesuai">
+        <h3>Contoh foto yang sesuai</h3>
+        <div class="pair">
+          <figure><img src="img/foto-dikirim.jpg" alt="Contoh foto setengah badan, jas hitam dan kemeja putih, latar abu-abu polos"><figcaption>Foto dikirim</figcaption></figure>
+          <div class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></div>
+          <figure><img src="img/hasil-idcard.jpg" alt="Hasil foto setelah dicetak di ID Card"><figcaption>Hasil ID Card</figcaption></figure>
+        </div>
+        <ul class="notes" id="notes"></ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.avoid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+.avoid li{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.avoid .ic{margin:0;flex:none}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.fact small{display:block;color:var(--muted);font-size:13px;font-weight:500}
+.fact b{display:block;color:var(--navy);font-size:21px;line-height:1.25;margin-top:4px}
+</style>
+<section id="hindari">
+  <div class="wrap">
+    <h2>Yang perlu dihindari</h2>
+    <p class="lead">Foto dengan ciri-ciri berikut biasanya harus diulang.</p>
+    <ul class="avoid" id="avoid"></ul>
+  </div>
+</section>
+
+<section id="upload">
+  <div class="wrap">
+    <h2>Ketentuan upload</h2>
+    <p class="lead">Foto diunggah melalui Google Form pendataan ID Card. Login akun Google diperlukan untuk mengunggah file.</p>
+    <div class="facts">
+      <div class="fact"><small>Format</small><b>JPG atau PNG</b></div>
+      <div class="fact"><small>Ukuran</small><b>Maks. 10 MB</b></div>
+      <div class="fact"><small>Jumlah</small><b>1 foto per orang</b></div>
+      <div class="fact"><small>Resolusi disarankan</small><b>1080 × 1350 px</b></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--orange);color:#fff;font-weight:700;margin-bottom:10px}
+.steps b{display:block;color:var(--navy);line-height:1.3;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:14.5px}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--navy);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:var(--bg)}
+.tabs button:focus-visible,.copy:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.prompt{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--orange);border-radius:16px;overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.ph h3{margin:0;font-size:18px;color:var(--navy)}
+.copy{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 20px;border-radius:12px;border:0;background:var(--orange);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.copy.done{background:var(--ok)}
+.copy svg{width:16px;height:16px}
+.ptext{padding:16px 18px;white-space:pre-wrap;font-size:15px;line-height:1.65;margin:0;font-family:inherit;user-select:text}
+.tip{margin-top:18px;background:var(--soft);border-radius:14px;padding:14px 18px;font-size:15px}
+</style>
+<section id="ai">
+  <div class="wrap">
+    <h2>Merapikan foto dengan AI</h2>
+    <p class="lead">Opsional, untuk yang belum memiliki foto formal berkualitas studio.</p>
+    <ol class="steps">
+      <li><b>Ambil foto dasar</b><span>Foto setengah badan dengan kamera belakang HP, di dekat jendela agar terang, memakai pakaian formal.</span></li>
+      <li><b>Buka aplikasi AI gambar</b><span>Misalnya Gemini atau ChatGPT, yang bisa mengedit foto dari gambar yang diunggah.</span></li>
+      <li><b>Unggah foto &amp; tempel prompt</b><span>Unggah foto Anda sendiri, lalu salin prompt di bawah sesuai jenis kelamin.</span></li>
+      <li><b>Periksa hasilnya</b><span>Wajah wajib tetap sama persis. Jika berubah, ulangi atau gunakan foto asli.</span></li>
+    </ol>
+
+    <div class="tabs" role="tablist" aria-label="Pilih prompt">
+      <button role="tab" id="tab-l" aria-selected="true" aria-controls="panel">Laki-laki</button>
+      <button role="tab" id="tab-p" aria-selected="false" aria-controls="panel">Perempuan</button>
+    </div>
+    <div class="prompt" id="panel" role="tabpanel">
+      <div class="ph">
+        <h3 id="ptitle">Prompt untuk laki-laki</h3>
+        <button class="copy" id="copy" type="button"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg><span>Salin prompt</span></button>
+      </div>
+      <pre class="ptext" id="ptext"></pre>
+    </div>
+    <p class="tip"><strong>Catatan:</strong> hasil AI berlatar abu-abu muda sudah dapat diterima. Simpan hasilnya dalam resolusi asli (jangan di-screenshot), lalu unggah melalui Google Form.</p>
+  </div>
+</section>
+</main>
+
+<style>
+.foot{background:linear-gradient(120deg,#e8261c,#f15a22 60%,#ff9a00);color:#fff}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-top:36px;padding-bottom:36px}
+.foot h2{color:#fff;margin:0}
+.foot p{margin:4px 0 0;opacity:.92}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:14px;background:#fff;color:#c2340f;font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:3px solid #1f2560;outline-offset:3px}
+.foot .small{display:block;font-size:13px;opacity:.85;border-top:1px solid rgba(255,255,255,.3);padding-top:14px;padding-bottom:18px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div><h2>Foto sudah siap?</h2><p>Unggah melalui Google Form pendataan ID Card sebelum 17 Desember 2026.</p></div>
+    <a class="btn" href="https://forms.gle/9GrPfepvzp17en816">Buka Google Form</a>
+  </div>
+  <div class="wrap small">Yayasan Pendidikan Jabal Rahmah Mulia · jrm.sch.id</div>
+</footer>
+
+<script>
+{
+const ok='<span class="ic ok" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.3 5.8 10 11 4"/></svg></span>';
+const no='<span class="ic no" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l6 6M10 4l-6 6"/></svg></span>';
+const rules=[
+ ['Kualitas HD','Jelas, tajam, tidak buram atau pecah. Bukan screenshot dan bukan foto dari foto. Disarankan minimal 1080 × 1350 piksel.'],
+ ['Setengah badan','Dari atas kepala sampai dada/pinggang, dengan sedikit ruang kosong di atas kepala.'],
+ ['Badan sedikit menyerong','Badan serong ke samping, bahu rileks, wajah dan pandangan lurus ke kamera.'],
+ ['Pakaian formal','Kemeja dengan jas/blazer atau seragam kerja yang rapi. Peci atau hijab dikenakan dengan rapi.'],
+ ['Ekspresi ramah','Senyum natural dan percaya diri. Tanpa kacamata hitam, masker, atau topi non-formal.'],
+ ['Latar belakang','<strong>Transparan (PNG) lebih diutamakan.</strong> Jika tidak bisa, gunakan latar polos abu-abu muda atau putih tanpa benda lain.'],
+ ['Pencahayaan','Terang dan merata, tidak ada bayangan keras di wajah, tanpa filter/beauty berlebihan.']];
+document.getElementById('rules').innerHTML=rules.map(([t,d])=>`<li>${ok}<div><b>${t}</b><span>${d}</span></div></li>`).join('');
+const notes=['Setengah badan, wajah jelas','Badan serong, wajah ke kamera','Jas dan kemeja rapi, peci rapi','Latar polos, mudah dihapus','Tajam dan terang merata'];
+document.getElementById('notes').innerHTML=notes.map(n=>`<li>${ok}${n}</li>`).join('');
+const avoid=['Selfie dengan tangan atau HP terlihat','Foto hasil crop dari foto bersama','Latar ramai (ruangan, pohon, kendaraan)','Foto gelap atau membelakangi cahaya','Pakaian santai (kaos, jaket)','Filter, stiker, atau bingkai tambahan'];
+document.getElementById('avoid').innerHTML=avoid.map(a=>`<li>${no}<span>${a}</span></li>`).join('');
+
+const idt=w=>`IDENTITAS (prioritas tertinggi). Gunakan wajah, fitur wajah, warna kulit, gaya rambut, warna rambut, postur tubuh, dan senyum asli ${w} di (referensi) secara persis. Wajah harus tetap identik dan jelas dikenali sebagai orang yang sama. Pertahankan senyum aslinya dari (referensi).`;
+const pose=a=>`Potret setengah badan dengan pose tubuh serong tiga perempat ke kiri, bahu rileks, kepala menghadap lurus ke kamera, ekspresi ramah dan percaya diri. ${a}, pencahayaan studio lembut, hasil foto tajam dan profesional.`;
+const tail=`Latar belakang: polos abu-abu muda, studio seamless, bersih dan rata.
+Pencahayaan: lampu studio lembut dan merata, tekstur kulit alami, fokus tajam, kualitas foto potret profesional.
+Rasio: 4:5 potret.`;
+const P={
+ l:{t:'Prompt untuk laki-laki',x:`${idt('pria')}\n\n${pose('Mengenakan kemeja rapi dan blazer')}\n\n${tail}`},
+ p:{t:'Prompt untuk perempuan',x:`${idt('perempuan')}\n\n${pose('Mengenakan busana formal yang rapi')}\n\n${tail}`}};
+let cur='l';
+const pt=document.getElementById('ptext'),ti=document.getElementById('ptitle'),cb=document.getElementById('copy'),lbl=cb.querySelector('span');
+const tabs={l:document.getElementById('tab-l'),p:document.getElementById('tab-p')};
+const show=k=>{cur=k;pt.textContent=P[k].x;ti.textContent=P[k].t;for(const [key,b] of Object.entries(tabs))b.setAttribute('aria-selected',key===k);reset();};
+let timer;
+const reset=()=>{clearTimeout(timer);cb.classList.remove('done');lbl.textContent='Salin prompt';};
+const selectText=()=>{const r=document.createRange();r.selectNodeContents(pt);const s=getSelection();s.removeAllRanges();s.addRange(r);};
+cb.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(P[cur].x);cb.classList.add('done');lbl.textContent='Tersalin!';}
+  catch(e){selectText();lbl.textContent='Teks dipilih, tekan salin';}
+  clearTimeout(timer);timer=setTimeout(reset,2500);
+});
+tabs.l.addEventListener('click',()=>show('l'));
+tabs.p.addEventListener('click',()=>show('p'));
+document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const k=cur==='l'?'p':'l';show(k);tabs[k].focus();}});
+show('l');
+}
+</script>
+</body>
+</html>
